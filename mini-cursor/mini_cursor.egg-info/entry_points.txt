@@ -1,0 +1,2 @@
+[console_scripts]
+mini-cursor = mini_cursor:main

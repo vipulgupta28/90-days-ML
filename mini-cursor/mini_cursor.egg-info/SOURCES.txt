@@ -1,0 +1,10 @@
+README.md
+mini_cursor.py
+pyproject.toml
+tools.py
+mini_cursor.egg-info/PKG-INFO
+mini_cursor.egg-info/SOURCES.txt
+mini_cursor.egg-info/dependency_links.txt
+mini_cursor.egg-info/entry_points.txt
+mini_cursor.egg-info/requires.txt
+mini_cursor.egg-info/top_level.txt
